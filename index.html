@@ -786,5 +786,76 @@
         renderPage(1);
       });
   </script>
+  <!-- ===== Domain Notice Popup START ===== -->
+<style>
+  #domainNotice{
+    position:fixed;inset:0;z-index:99999;
+    display:none;align-items:center;justify-content:center;
+    background:rgba(0,0,0,.75);backdrop-filter:blur(6px);
+    padding:16px;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  }
+  #domainNotice .dn-box{
+    position:relative;width:100%;max-width:380px;
+    background:#14141a;color:#fff;border:1px solid #2a2a33;
+    border-radius:20px;padding:24px 20px;
+    box-shadow:0 20px 60px rgba(0,0,0,.6);
+  }
+  #domainNotice .dn-close{
+    position:absolute;top:12px;right:12px;width:32px;height:32px;
+    border:1px solid #2a2a33;background:#1c1c24;color:#aaa;
+    border-radius:8px;font-size:18px;cursor:pointer;
+  }
+  #domainNotice .dn-tag{font-size:11px;letter-spacing:2px;color:#888;margin-bottom:10px}
+  #domainNotice h2{margin:0 0 18px;font-size:22px;line-height:1.3}
+  #domainNotice h2 span{color:#ff7a45;font-style:italic}
+  #domainNotice .dn-link{
+    display:block;text-decoration:none;
+    background:#241e10;border:1px solid #6b5420;
+    border-radius:12px;padding:14px;margin-bottom:12px;color:#f5b82e;
+  }
+  #domainNotice .dn-link small{display:block;color:#a8873a;font-size:10px;letter-spacing:1.5px;margin-bottom:4px}
+  #domainNotice .dn-link b{font-size:15px;word-break:break-all}
+  #domainNotice .dn-tg{
+    display:block;text-align:center;text-decoration:none;
+    background:#229ed9;color:#fff;font-weight:600;
+    border-radius:12px;padding:14px;margin-bottom:12px;
+  }
+  #domainNotice .dn-dismiss{
+    width:100%;padding:13px;border-radius:12px;cursor:pointer;
+    background:#1c1c24;color:#fff;border:1px solid #2a2a33;font-size:15px;
+  }
+</style>
+
+<div id="domainNotice">
+  <div class="dn-box">
+    <button class="dn-close" onclick="closeDomainNotice()" aria-label="Close">&times;</button>
+    <div class="dn-tag">● NOTICE</div>
+    <h2>Kindly bookmark our<br>new <span>official</span> domain</h2>
+
+    <a class="dn-link" href="https://atozcartoonspremium.xyz" target="_blank" rel="noopener">
+      <small>VISIT &amp; SAVE</small>
+      <b>atozcartoonspremium.xyz</b>
+    </a>
+
+    <a class="dn-tg" href="https://t.me/+yt1dK4iKsR44ZTU0" target="_blank" rel="noopener">
+      ✈ Join Our Telegram Channel
+    </a>
+
+    <button class="dn-dismiss" onclick="closeDomainNotice()">Dismiss</button>
+  </div>
+</div>
+
+<script>
+  function closeDomainNotice(){
+    document.getElementById('domainNotice').style.display='none';
+    try{sessionStorage.setItem('domainNoticeSeen','1');}catch(e){}
+  }
+  window.addEventListener('load',function(){
+    var seen=false;
+    try{seen=sessionStorage.getItem('domainNoticeSeen');}catch(e){}
+    if(!seen){document.getElementById('domainNotice').style.display='flex';}
+  });
+</script>
+<!-- ===== Domain Notice Popup END ===== -->
 </body>
 </html>
