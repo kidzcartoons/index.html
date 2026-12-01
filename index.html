@@ -20,7 +20,7 @@
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "Atoz Cartoons Premium",
-    "url": "https://atozcartoonspremium.vercel.app/"
+    "url": "https://atozcartoonspremium.xyz/"
   }
   </script>
 
@@ -192,6 +192,29 @@
       pointer-events:none;
       z-index:2;
     }
+
+    .views-badge{
+      position:absolute;
+      top:10px;
+      left:10px;
+      z-index:3;
+      display:inline-flex;
+      align-items:center;
+      gap:6px;
+      padding:6px 10px;
+      border-radius:999px;
+      background:rgba(0,0,0,.78);
+      border:1px solid rgba(255,255,255,.16);
+      color:#fff;
+      font-size:11px;
+      font-weight:700;
+      backdrop-filter:blur(6px);
+      animation:viewBadgeIn .45s ease both;
+    }
+    .views-badge .eye-icon{color:#68d7df;font-size:14px}
+    .views-badge.bump{animation:viewBump .5s ease}
+    @keyframes viewBadgeIn{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:none}}
+    @keyframes viewBump{50%{transform:scale(1.12)}}
 
     .card:hover{
       transform:translateY(-6px);
@@ -644,12 +667,46 @@
       renderPage(getPage());
     }
 
+    function getPostSlug(post){
+      return String(post.slug || post.id || post.file || post.title || 'post')
+        .toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,180);
+    }
+
+    function loadPostViews(post, card){
+      const slug = getPostSlug(post);
+      const badge = card.querySelector('.views-badge');
+      fetch('/api/views?slug=' + encodeURIComponent(slug), {headers:{'Accept':'application/json'}})
+        .then(r => r.ok ? r.json() : null)
+        .then(data => {
+          if(data && typeof data.views === 'number'){
+            badge.querySelector('.view-number').textContent = data.views.toLocaleString();
+          }
+        }).catch(() => {});
+    }
+
+    function countPostView(post, card){
+      const slug = getPostSlug(post);
+      const badge = card.querySelector('.views-badge');
+      badge.classList.remove('bump');
+      void badge.offsetWidth;
+      badge.classList.add('bump');
+      try{
+        navigator.sendBeacon('/api/views', new Blob([JSON.stringify({slug})], {type:'application/json'}));
+      }catch(e){
+        fetch('/api/views', {
+          method:'POST', headers:{'Content-Type':'application/json'},
+          body:JSON.stringify({slug}), keepalive:true
+        }).catch(() => {});
+      }
+    }
+
     function createCard(post){
       const link = post.file || '#';
       const card = document.createElement('div');
       card.className = 'card';
       card.innerHTML = `
         ${post.pinned ? '<span class="pin-badge">📌</span>' : ''}
+        <span class="views-badge"><span class="eye-icon">👁</span> Views <b class="view-number">${Number(post.views || 0).toLocaleString()}</b></span>
         <img src="${post.image || ''}" alt="${post.title || ''}">
         <div class="card-info">
           <div class="tag-row">
@@ -660,7 +717,13 @@
           <div class="view-btn">VIEW DETAILS</div>
         </div>
       `;
-      card.onclick = () => { if (link && link !== '#') window.location.href = link; };
+      loadPostViews(post, card);
+      card.onclick = () => {
+        if (link && link !== '#') {
+          countPostView(post, card);
+          window.location.href = link;
+        }
+      };
       return card;
     }
 
@@ -787,7 +850,6 @@
         renderPage(1);
       });
   </script>
-  <!-- ===== Domain Notice Popup START ===== -->
 <style>
   #domainNotice{
     position:fixed;inset:0;z-index:99999;
@@ -857,6 +919,5 @@
     if(!seen){document.getElementById('domainNotice').style.display='flex';}
   });
 </script>
-<!-- ===== Domain Notice Popup END ===== -->
 </body>
 </html>
