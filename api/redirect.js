@@ -2164,7 +2164,8 @@ const linksDB = {
   '80bd6215b6574af3': 'https://gplinks.co/LOSnPrp?skip_sub=1',
   'f9dbb768f18c4e5a': 'https://gplinks.co/qLMt8?skip_sub=1',
   '93c897fc501a4adf': 'https://gplinks.co/wQgzfqz?skip_sub=1',
-  'f9ff0ce6b6c5444e': 'https://gplinks.co/YVEfN?skip_sub=1'
+  'f9ff0ce6b6c5444e': 'https://gplinks.co/YVEfN?skip_sub=1',
+  '50b23826428b46d6': 'https://gplinks.co/2d7ru5Ct?skip_sub=1'
 };
 
 export default function handler(req, res) {
