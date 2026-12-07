@@ -1,0 +1,73 @@
+
+name: Protect Existing Files From Deletion
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: protect-deletions-main
+  cancel-in-progress: false
+
+jobs:
+  restore-deleted-files:
+    name: Restore deleted files
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout latest main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Detect and restore deleted files
+        shell: bash
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.event.after }}
+        run: |
+          set -euo pipefail
+
+          if [[ "$BEFORE" =~ ^0+$ ]]; then
+            echo "No previous commit to compare."
+            exit 0
+          fi
+
+          git fetch origin main
+
+          restored=0
+
+          while IFS= read -r -d '' file; do
+            if [[ ! -e "$file" && ! -L "$file" ]]; then
+              echo "Restoring deleted file: $file"
+
+              git restore \
+                --source="$BEFORE" \
+                --staged \
+                --worktree \
+                -- "$file"
+
+              restored=$((restored + 1))
+            else
+              echo "File already exists; leaving it unchanged: $file"
+            fi
+          done < <(
+            git diff --diff-filter=D --name-only -z "$BEFORE" "$AFTER"
+          )
+
+          if [[ "$restored" -eq 0 ]]; then
+            echo "No deleted files need restoring."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git commit -m "Restore deleted files automatically"
+
+          git push origin HEAD:main
