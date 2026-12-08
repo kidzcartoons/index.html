@@ -2283,7 +2283,11 @@ const linksDB = {
   '580475d101424822': 'https://gplinks.co/UTpSiLoP?skip_sub=1',
   '5e5a175e3a384998': 'https://gplinks.co/3p8o8CDT?skip_sub=1',
   '80d8de8888a644ec': 'https://gplinks.co/zhi8Qdno?skip_sub=1',
-  'b9a21e03295142d2': 'https://gplinks.co/BckACWZB?skip_sub=1'
+  'b9a21e03295142d2': 'https://gplinks.co/BckACWZB?skip_sub=1',
+  '52c428278acd4c41': 'https://gplinks.co/bpatoR?skip_sub=1',
+  '275e17a05d544502': 'https://gplinks.co/B4i95?skip_sub=1',
+  '2e1b4d4c27a64821': 'https://gplinks.co/ItASkC?skip_sub=1',
+  '6527e354a36e4a05': 'https://gplinks.co/xMdRf?skip_sub=1'
 };
 
 export default function handler(req, res) {
