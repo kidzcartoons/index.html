@@ -2395,7 +2395,11 @@ const linksDB = {
   '938f6cf5aa9a4315': 'https://gplinks.co/hxNlCct?skip_sub=1',
   '82952218ccbd493c': 'https://gplinks.co/DlFQ6Dn?skip_sub=1',
   '73281c2d44e74af6': 'https://gplinks.co/ytYh9s?skip_sub=1',
-  '04e4069e5183435c': 'https://gplinks.co/MCE2xFxv?skip_sub=1'
+  '04e4069e5183435c': 'https://gplinks.co/MCE2xFxv?skip_sub=1',
+  '44dbf06f3ac5489c': 'https://gplinks.co/fn2FEG3?skip_sub=1',
+  '8987ce3d79e74272': 'https://gplinks.co/UYgelB5?skip_sub=1',
+  '0f46b221cc7344dc': 'https://gplinks.co/lYT9T?skip_sub=1',
+  '52af294c88dd44c3': 'https://gplinks.co/8FDqTL?skip_sub=1'
   
 };
 
