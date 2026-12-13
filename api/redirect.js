@@ -2393,7 +2393,9 @@ const linksDB = {
   '0e325d045136468e': 'https://gplinks.co/XYy3K?skip_sub=1',
   '1fd27d697ecc4589': 'https://gplinks.co/2W3Yi6x?skip_sub=1',
   '938f6cf5aa9a4315': 'https://gplinks.co/hxNlCct?skip_sub=1',
-  '82952218ccbd493c': 'https://gplinks.co/DlFQ6Dn?skip_sub=1'
+  '82952218ccbd493c': 'https://gplinks.co/DlFQ6Dn?skip_sub=1',
+  '73281c2d44e74af6': 'https://gplinks.co/ytYh9s?skip_sub=1',
+  '04e4069e5183435c': 'https://gplinks.co/MCE2xFxv?skip_sub=1'
   
 };
 
