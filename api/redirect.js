@@ -2449,7 +2449,13 @@ const linksDB = {
   'f262a48fa08b48a7': 'https://gplinks.co/JoFe8P?skip_sub=1',
   '549e13ef0a5f4c40': 'https://gplinks.co/dEgiF?skip_sub=1',
   '2e89e82dab3c48a2': 'https://gplinks.co/6yX33NA?skip_sub=1',
-  '67df78ddf4514d1e': 'https://gplinks.co/mb0zknz?skip_sub=1'
+  '67df78ddf4514d1e': 'https://gplinks.co/mb0zknz?skip_sub=1',
+  '036e13adbbb64b04': 'https://gplinks.co/g295hoc?skip_sub=1',
+  'cab9a26546ff4b16': 'https://gplinks.co/b1c9MTF?skip_sub=1',
+  'fa613840c8a64b8a': 'https://gplinks.co/BnzCtZ?skip_sub=1',
+  'a61653d77424431f': 'https://gplinks.co/5oHO6o?skip_sub=1',
+  '811e2bc73e9c4889': 'https://gplinks.co/igBXLw?skip_sub=1',
+  '586ab74c22864032': 'https://gplinks.co/PPqVfkeB?skip_sub=1'
   
 };
 
