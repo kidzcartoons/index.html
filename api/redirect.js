@@ -2485,9 +2485,9 @@ const linksDB = {
   '6443bca855e4492f': 'https://gplinks.co/GpowX?skip_sub=1',
   '78dcdcd6e3574446': 'https://gplinks.co/hrElcsZ?skip_sub=1',
   '9f2928b734c74b0d': 'https://gplinks.co/nVgGsK?skip_sub=1',
+  'ad3329bfceaa489a': 'https://gplinks.co/UV5tdKXx?skip_sub=1',
+  'a82726858f8f4229': 'https://gplinks.co/zUWLKP9?skip_sub=1',
   
-  '286f57ef26cc4141': 'https://gplinks.co/MyEMYW?skip_sub=1',
-  '286f57ef26cc4141': 'https://gplinks.co/MyEMYW?skip_sub=1',
   '286f57ef26cc4141': 'https://gplinks.co/MyEMYW?skip_sub=1',
   '286f57ef26cc4141': 'https://gplinks.co/MyEMYW?skip_sub=1',
   '286f57ef26cc4141': 'https://gplinks.co/MyEMYW?skip_sub=1'
