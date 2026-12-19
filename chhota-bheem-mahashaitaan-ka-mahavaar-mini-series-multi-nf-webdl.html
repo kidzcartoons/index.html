@@ -1,643 +1,933 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chhota Bheem: Mahashaitaan Ka Mahavaar Mini Series Multi Audio NF WEB-DL - Atoz Cartoons Premium</title>
-  <link rel="icon" type="image/jpeg" href="favicon.jpg">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <style>
-    *{margin:0;padding:0;box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{background:#0a0a0a;color:#e8e8e8;font-family:Segoe UI,Tahoma,Verdana,sans-serif}
-    a{text-decoration:none;color:inherit}
-    img{display:block;max-width:100%;height:auto}
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chhota Bheem: Mahashaitaan Ka Mahavaar Mini Series Multi Audio NF WEB-DL - Atoz Cartoons Premium</title>
+    <link rel="icon" type="image/jpeg" href="favicon.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
 
-    .topbar{
-      position:sticky;top:0;z-index:9999;
-      background:linear-gradient(135deg,#161616,#0d0d0d);
-      border-bottom:1px solid #272727;
-      display:flex;align-items:center;gap:10px;
-      padding:14px 15px;
-    }
+        html {
+            scroll-behavior: smooth
+        }
 
-    .brand{
-      display:flex;align-items:center;gap:10px;
-      color:#ff4757;font-weight:800;font-size:20px;
-      min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
-      flex:1;
-      cursor:pointer;
-      transition:.2s ease;
-    }
-    .brand.hide{
-      opacity:0;transform:translateX(-10px);pointer-events:none;width:0;min-width:0;flex:0;
-    }
+        body {
+            background: #0a0a0a;
+            color: #e8e8e8;
+            font-family: Segoe UI, Tahoma, Verdana, sans-serif
+        }
 
-    .search-toggle{
-      width:42px;height:42px;border-radius:50%;
-      border:none;background:#ff4757;color:#fff;cursor:pointer;
-      display:flex;align-items:center;justify-content:center;flex:0 0 auto;
-      margin-left:auto;
-    }
+        a {
+            text-decoration: none;
+            color: inherit
+        }
 
-    .search-head{
-      display:none;align-items:center;gap:8px;
-      flex:1;min-width:0;justify-content:flex-end;
-    }
-    .search-head.active{display:flex}
-    .search-head input{
-      flex:1;min-width:0;border:none;outline:none;background:#111;color:#fff;
-      border-radius:999px;padding:12px 16px;border:1px solid #2a2a2a;
-    }
-    .search-head button{
-      border:none;background:#ff4757;color:#fff;width:42px;height:42px;border-radius:50%;
-      cursor:pointer;flex:0 0 auto;
-    }
+        img {
+            display: block;
+            max-width: 100%;
+            height: auto
+        }
 
-    .wrap{max-width:1000px;margin:auto;padding:15px}
-    .open-hero{position:relative;border-radius:18px;overflow:hidden;background:#111;border:1px solid #2a2a2a;box-shadow:0 12px 28px rgba(0,0,0,.25)}
-    .open-hero img{width:100%;height:260px;object-fit:cover;display:block}
-    .open-hero .overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.8),rgba(0,0,0,.15))}
-    .open-hero .text{position:absolute;left:16px;bottom:16px;right:16px}
-    .open-hero h1{font-size:24px;color:#fff;margin-bottom:6px;text-shadow:0 2px 10px rgba(0,0,0,.45)}
-    .open-hero p{color:#ddd;font-size:14px;line-height:1.7}
+        .topbar {
+            position: sticky;
+            top: 0;
+            z-index: 9999;
+            background: linear-gradient(135deg, #161616, #0d0d0d);
+            border-bottom: 1px solid #272727;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 15px;
+        }
 
-    .poster {
-     width: 100%;
-     max-width:360px;
-     margin:18px auto 0;
-     display:block;
-     border-radius:16px;
-     border:3px solid #ff4757;
-     box-shadow:0 10px 26px rgba(255,71,87,0.22);
-     object-fit: contain;
-     background: #000;
-    }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #ff4757;
+            font-weight: 800;
+            font-size: 20px;
+            min-width: 0;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            flex: 1;
+            cursor: pointer;
+            transition: .2s ease;
+        }
 
-    .box{margin-top:18px;background:linear-gradient(145deg,#1a1a1a,#111);border:1px solid #2b2b2b;border-radius:16px;padding:18px}
-    .box h2{color:#ff4757;font-size:20px;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid #ff4757;display:flex;align-items:center;gap:8px}
-    table{width:100%;border-collapse:collapse}
-    td{padding:10px 0;font-size:14px;vertical-align:top}
-    td:first-child{color:#ff4757;font-weight:700;width:40%}
-    .story{line-height:1.9;color:#cfcfcf;font-size:15px}
-    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-    .tag{padding:6px 10px;border-radius:999px;background:#222;border:1px solid #2d2d2d;font-size:11px;font-weight:700;text-transform:uppercase}
-    .ep-title{margin:26px 0 14px;font-size:22px;font-weight:800;border-left:4px solid #ff4757;padding-left:12px}
-    .ep{background:linear-gradient(145deg,#1a1a1a,#111);border:1px solid #2a2a2a;border-radius:16px;padding:16px;margin-bottom:14px}
-    .ep h3{font-size:18px;margin-bottom:10px;color:#fff}
-    .btns{display:grid;gap:10px;margin-top:10px}
-    .btn{display:block;text-align:center;padding:14px 12px;border-radius:10px;color:#fff;font-weight:800;font-size:14px;transition:.2s}
-    .btn:hover{transform:translateY(-2px)}
-    .drive{background:linear-gradient(45deg,#1A2B40,#2B4563)}
-    .mega{background:linear-gradient(45deg,#ff5252,#ff7043)}
-    .tg{background:linear-gradient(45deg,#493078,#7046A8)}
-    .howto{margin-top:18px;border-radius:12px;overflow:hidden;border:1px solid #2b2b2b;background:#10131a}
-    .howto a{display:block;padding:16px;color:#66a6ff;font-weight:800;text-align:center}
-    .footer{margin-top:26px;background:linear-gradient(135deg,#111,#0a0a0a);border-top:2px solid #ff4757;padding:22px 15px 26px;text-align:center}
-    .footer p{color:#a0a0a0;font-size:14px;line-height:1.8}
-    .footer .copyright{color:#ff4757;font-weight:800;margin-top:8px}
+        .brand.hide {
+            opacity: 0;
+            transform: translateX(-10px);
+            pointer-events: none;
+            width: 0;
+            min-width: 0;
+            flex: 0;
+        }
 
-    @media (max-width: 768px){
-      .wrap{padding:12px}
-      .open-hero img{height:200px}
-      .box{padding:16px}
-      td:first-child{width:42%}
-      .brand{font-size:18px}
-      .poster{max-width:100%}
-    }
+        .search-toggle {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            border: none;
+            background: #ff4757;
+            color: #fff;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex: 0 0 auto;
+            margin-left: auto;
+        }
 
-    @media (min-width: 769px) and (max-width: 1199px){
-      .poster{max-width:820px}
-    }
+        .search-head {
+            display: none;
+            align-items: center;
+            gap: 8px;
+            flex: 1;
+            min-width: 0;
+            justify-content: flex-end;
+        }
 
-    @media (min-width: 1200px){
-      .poster{max-width:980px}
-    }
-    .quality-btn{
-width:100%;
-padding:15px;
-margin-top:10px;
-background:linear-gradient(45deg,#202020,#ff4757);
-border:1px solid #ff4757;
-border-radius:10px;
-color:#fff;
-font-size:16px;
-font-weight:700;
-cursor:pointer;
-}
+        .search-head.active {
+            display: flex
+        }
 
-.quality-content{
-display:none;
-margin-top:15px;
-}
+        .search-head input {
+            flex: 1;
+            min-width: 0;
+            border: none;
+            outline: none;
+            background: #111;
+            color: #fff;
+            border-radius: 999px;
+            padding: 12px 16px;
+            border: 1px solid #2a2a2a;
+        }
 
-.quality-content.show{
-display:block;
-}
+        .search-head button {
+            border: none;
+            background: #ff4757;
+            color: #fff;
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            cursor: pointer;
+            flex: 0 0 auto;
+        }
 
-.episode-title{
-color:#fff;
-font-size:18px;
-font-weight:700;
-margin:18px 0 10px;
-padding-left:8px;
-border-left:4px solid #ff4757;
-  }
+        .wrap {
+            max-width: 1000px;
+            margin: auto;
+            padding: 15px
+        }
 
-    .new-badge{
-  display:inline-block;
-  vertical-align:middle;
-  margin-left:8px;
-  padding:3px 8px;
-  font-size:11px;
-  font-weight:800;
-  letter-spacing:.5px;
-  color:#fff;
-  background:linear-gradient(45deg,#ff4757,#ff7f50);
-  border-radius:999px;
-  border:1px solid rgba(255,255,255,.25);
-  text-transform:uppercase;
-  animation:newPulse 1.6s ease-in-out infinite;
-}
+        .open-hero {
+            position: relative;
+            border-radius: 18px;
+            overflow: hidden;
+            background: #111;
+            border: 1px solid #2a2a2a;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, .25)
+        }
 
-@keyframes newPulse{
-  0%,100%{
-    transform:scale(1);
-    box-shadow:0 0 0 0 rgba(255,71,87,.55);
-  }
-  50%{
-    transform:scale(1.08);
-    box-shadow:0 0 12px 2px rgba(255,71,87,.45);
-  }
-}
-  </style>
+        .open-hero img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            display: block
+        }
+
+        .open-hero .overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, .8), rgba(0, 0, 0, .15))
+        }
+
+        .open-hero .text {
+            position: absolute;
+            left: 16px;
+            bottom: 16px;
+            right: 16px
+        }
+
+        .open-hero h1 {
+            font-size: 24px;
+            color: #fff;
+            margin-bottom: 6px;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, .45)
+        }
+
+        .open-hero p {
+            color: #ddd;
+            font-size: 14px;
+            line-height: 1.7
+        }
+
+        .poster {
+            width: 100%;
+            max-width: 360px;
+            margin: 18px auto 0;
+            display: block;
+            border-radius: 16px;
+            border: 3px solid #ff4757;
+            box-shadow: 0 10px 26px rgba(255, 71, 87, 0.22);
+            object-fit: contain;
+            background: #000;
+        }
+
+        .box {
+            margin-top: 18px;
+            background: linear-gradient(145deg, #1a1a1a, #111);
+            border: 1px solid #2b2b2b;
+            border-radius: 16px;
+            padding: 18px
+        }
+
+        .box h2 {
+            color: #ff4757;
+            font-size: 20px;
+            margin-bottom: 14px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #ff4757;
+            display: flex;
+            align-items: center;
+            gap: 8px
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse
+        }
+
+        td {
+            padding: 10px 0;
+            font-size: 14px;
+            vertical-align: top
+        }
+
+        td:first-child {
+            color: #ff4757;
+            font-weight: 700;
+            width: 40%
+        }
+
+        .story {
+            line-height: 1.9;
+            color: #cfcfcf;
+            font-size: 15px
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 12px
+        }
+
+        .tag {
+            padding: 6px 10px;
+            border-radius: 999px;
+            background: #222;
+            border: 1px solid #2d2d2d;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase
+        }
+
+        .ep-title {
+            margin: 26px 0 14px;
+            font-size: 22px;
+            font-weight: 800;
+            border-left: 4px solid #ff4757;
+            padding-left: 12px
+        }
+
+        .ep {
+            background: linear-gradient(145deg, #1a1a1a, #111);
+            border: 1px solid #2a2a2a;
+            border-radius: 16px;
+            padding: 16px;
+            margin-bottom: 14px
+        }
+
+        .ep h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #fff
+        }
+
+        .btns {
+            display: grid;
+            gap: 10px;
+            margin-top: 10px
+        }
+
+        .btn {
+            display: block;
+            text-align: center;
+            padding: 14px 12px;
+            border-radius: 10px;
+            color: #fff;
+            font-weight: 800;
+            font-size: 14px;
+            transition: .2s
+        }
+
+        .btn:hover {
+            transform: translateY(-2px)
+        }
+
+        .drive {
+            background: linear-gradient(45deg, #1A2B40, #2B4563)
+        }
+
+        .mega {
+            background: linear-gradient(45deg, #ff5252, #ff7043)
+        }
+
+        .tg {
+            background: linear-gradient(45deg, #493078, #7046A8)
+        }
+
+        .howto {
+            margin-top: 18px;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #2b2b2b;
+            background: #10131a
+        }
+
+        .howto a {
+            display: block;
+            padding: 16px;
+            color: #66a6ff;
+            font-weight: 800;
+            text-align: center
+        }
+
+        .footer {
+            margin-top: 26px;
+            background: linear-gradient(135deg, #111, #0a0a0a);
+            border-top: 2px solid #ff4757;
+            padding: 22px 15px 26px;
+            text-align: center
+        }
+
+        .footer p {
+            color: #a0a0a0;
+            font-size: 14px;
+            line-height: 1.8
+        }
+
+        .footer .copyright {
+            color: #ff4757;
+            font-weight: 800;
+            margin-top: 8px
+        }
+
+        @media (max-width: 768px) {
+            .wrap {
+                padding: 12px
+            }
+
+            .open-hero img {
+                height: 200px
+            }
+
+            .box {
+                padding: 16px
+            }
+
+            td:first-child {
+                width: 42%
+            }
+
+            .brand {
+                font-size: 18px
+            }
+
+            .poster {
+                max-width: 100%
+            }
+        }
+
+        @media (min-width: 769px) and (max-width: 1199px) {
+            .poster {
+                max-width: 820px
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .poster {
+                max-width: 980px
+            }
+        }
+
+        .quality-btn {
+            width: 100%;
+            padding: 15px;
+            margin-top: 10px;
+            background: linear-gradient(45deg, #202020, #ff4757);
+            border: 1px solid #ff4757;
+            border-radius: 10px;
+            color: #fff;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .quality-content {
+            display: none;
+            margin-top: 15px;
+        }
+
+        .quality-content.show {
+            display: block;
+        }
+
+        .episode-title {
+            color: #fff;
+            font-size: 18px;
+            font-weight: 700;
+            margin: 18px 0 10px;
+            padding-left: 8px;
+            border-left: 4px solid #ff4757;
+        }
+
+        .new-badge {
+            display: inline-block;
+            vertical-align: middle;
+            margin-left: 8px;
+            padding: 3px 8px;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: .5px;
+            color: #fff;
+            background: linear-gradient(45deg, #ff4757, #ff7f50);
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, .25);
+            text-transform: uppercase;
+            animation: newPulse 1.6s ease-in-out infinite;
+        }
+
+        @keyframes newPulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(255, 71, 87, .55);
+            }
+
+            50% {
+                transform: scale(1.08);
+                box-shadow: 0 0 12px 2px rgba(255, 71, 87, .45);
+            }
+        }
+    </style>
 </head>
-  <script data-cfasync="false" src="https://abscloud.org/1/a49cf14f7e251ff7694bd30efd0189a7"></script>
+<script data-cfasync="false" src="https://abscloud.org/1/a49cf14f7e251ff7694bd30efd0189a7"></script>
+
 <body>
-  <div class="topbar">
-    <div class="brand" id="brandTitle" onclick="window.location.href='/'">
-      <i class="fas fa-play-circle"></i> Atoz Cartoons Premium
+    <div class="topbar">
+        <div class="brand" id="brandTitle" onclick="window.location.href='/'">
+            <i class="fas fa-play-circle"></i> Atoz Cartoons Premium
+        </div>
+
+        <form class="search-head" id="searchBox" onsubmit="return false;">
+            <input id="searchInput" type="search" placeholder="Type here to search…" />
+            <button id="searchBtn" type="button"><i class="fas fa-search"></i></button>
+        </form>
+
+        <button class="search-toggle" id="searchToggle" type="button"><i class="fas fa-search"></i></button>
     </div>
 
-    <form class="search-head" id="searchBox" onsubmit="return false;">
-      <input id="searchInput" type="search" placeholder="Type here to search…" />
-      <button id="searchBtn" type="button"><i class="fas fa-search"></i></button>
-    </form>
-
-    <button class="search-toggle" id="searchToggle" type="button"><i class="fas fa-search"></i></button>
-  </div>
-
-  <div class="wrap">
-    <div class="open-hero">
-      <img src="https://i.postimg.cc/JzVj1jyB/file-00000000492481f49c3ae111f5c76ba4.png" alt="Atoz Cartoons Premium Chhota Bheem: Mahashaitaan Rise of the Dark Dimension Mini Series">
-      <div class="overlay"></div>
-      <div class="text">
-        <h1>Chhota Bheem: Mahashaitaan Ka Mahavaar</h1>
-        <p>Chhota Bheem and his friends face a new challenge when the powerful MahaShaitaan threatens peace across different kingdoms....</p>
-      </div>
-    </div>
-
-    <img class="poster" src="https://i.postimg.cc/3JMZwsVh/Picsart-26-12-19-11-13-43-069.jpg" alt="Atoz Cartoons Premium - Chhota Bheem: Mahashaitaan Rise of the Dark Dimension Mini Series">
-
-    <div class="box">
-      <h2><i class="fas fa-info-circle"></i> DETAILS</h2>
-      <table>
-        <tr><td>Title</td><td>Chhota Bheem: Mahashaitaan Ka Mahavaar</td></tr>
-        <tr><td>Release Year</td><td>2024</td></tr>
-        <tr><td>Genre</td><td>Animation • Action • Adventure</td></tr>
-        <tr><td>Episodes</td><td>03</td></tr>
-        <tr><td>Quality</td><td>540p, 720p, 1080p NF WEB-DL</td></tr>
-        <tr><td>Language</td><td>Hindi - English (AAC 2.0 - 128kbps)</td></tr>
-        <tr><td>Duration</td><td>46 Minutes (Per Episode)</td></tr>
-        <tr><td>OTT</td><td>Netflix</td></tr>
-        <tr><td>Uploader</td><td>Atoz Cartoons Premium</td></tr>
-      </table>
-      
-      <div class="tags">
-        <span class="tag">MINI SERIES</span>
-        <span class="tag">DUAL AUDIO</span>
-        <span class="tag">HINDI DUBBED</span>
-        <span class="tag">ENGLISH DUB</span>
-        <span class="tag">ENGLISH SUB</span>
-        <span class="tag">NETFLIX</span>
-      </div>
-    </div>
-
-    <div class="box">
-      <h2><i class="fas fa-book"></i> STORY</h2>
-      <div class="story">Chhota Bheem and his friends face a new challenge when the powerful MahaShaitaan threatens peace across different kingdoms. As evil forces spread chaos, Bheem and his team must come together, overcome difficult challenges, and fight to protect their world. An exciting adventure filled with courage, friendship, and teamwork.Chhota Bheem and his friends face a new challenge when the powerful MahaShaitaan threatens peace across different kingdoms. As evil forces spread chaos, Bheem and his team must come together, overcome difficult challenges, and fight to protect their world. An exciting adventure filled with courage, friendship, and teamwork.</div>
-    </div>
-
-    <script>
-  atOptions = {
-    'key' : '3d21b21b3991467067e736e54be67878',
-    'format' : 'iframe',
-    'height' : 50,
-    'width' : 320,
-    'params' : {}
-  };
-</script>
-<script data-cfasync="false" src="https://bauval.org/22/3d21b21b3991467067e736e54be67878"></script>
-
-    <div class="box">
-      <h2><i class="fab fa-telegram-plane"></i> JOIN US ON TELEGRAM</h2>
-      <div class="story" style="text-align:center">
-        <a href="https://t.me/+yt1dK4iKsR44ZTU0" target="_blank" rel="noopener noreferrer" style="color:#5ab7ff;font-weight:800">Open Telegram Channel</a>
-      </div>
-    </div>
-
-    <script>
-  atOptions = {
-    'key' : '636f9872420352dbbad428c82dd14bd5',
-    'format' : 'iframe',
-    'height' : 50,
-    'width' : 320,
-    'params' : {}
-  };
-</script>
-<script src="https://bauval.org/22/636f9872420352dbbad428c82dd14bd5"></script>
-
-    <div class="ep-title">DOWNLOAD LINKS</div>
-
-    <div class="ep">
-
-<button class="quality-btn" onclick="toggleQuality(this)">
-540p NF WEB-DL ESubs (H264)
-</button>
-
-<div class="quality-content">
-
-<div class="episode-title">
-01. Mahapankti Mahapralay
-</div>
-
-<div class="btns">
-<a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=135b42c6943e45f4">
-GDFLiX - Watch/Download - 277MB
-</a>
-
-<a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=1261b7bc3d344711">
-Telegram - Watch/Download - 277MB
-</a>
-</div>
-
-<div class="episode-title">
-02. Yogi Parashar ke Mitra
-</div>
-
-<div class="btns">
-<a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=bb9c638df078461e">
-GDFLiX - Watch/Download - 221MB
-</a>
-
-<a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=90d3cbb3dae84211">
-Telegram - Watch/Download - 221MB
-</a>
-</div>
-
-<div class="episode-title">
-03. Bhabhoot Kaal Ka Tejas
-</div>
-
-<div class="btns">
-<a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=cacd792d7c384856">
-GDFLiX - Watch/Download - 233MB
-</a>
-
-<a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=c8833dfbd36647df">
-Telegram - Watch/Download - 233MB
-</a>
-</div>
-</div>
-    </div>
-
-    <div class="ep">
-
-<button class="quality-btn" onclick="toggleQuality(this)">
-720p NF WEB-DL ESubs (H265)
-</button>
-
-<div class="quality-content">
-
-<div class="episode-title">
-01. Divyadeevar Ki Suraksha
-</div>
-
-<div class="btns">
-<a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=0a24d62f41b84635">
-GDFLiX - Watch/Download - 244MB
-</a>
-
-<a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=ffa44be52b154d8b">
-Telegram - Watch/Download - 244MB
-</a>
-</div>
-
-<div class="episode-title">
-02. Lavalok Ke Danav
-</div>
-
-<div class="btns">
-<a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=9cc8904e251e454d">
-GDFLiX - Watch/Download - 236MB
-</a>
-
-<a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=a40a10f490574575">
-Telegram - Watch/Download - 236MB
-</a>
-</div>
-
-<div class="episode-title">
-03. Divyadeevar Ka Naash
-</div>
-
-<div class="btns">
-<a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=430a3726130041da">
-GDFLiX - Watch/Download - 237MB
-</a>
-
-<a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=57e16a2389474188">
-Telegram - Watch/Download - 237MB
-</a>
-</div>
-</div>
-    </div>
-
-      <div class="ep">
-
-<button class="quality-btn" onclick="toggleQuality(this)">
-720p NF WEB-DL ESubs (H264)
-</button>
-
-<div class="quality-content">
-
-<div class="episode-title">
-01. Divyadeevar Ki Suraksha
-</div>
-
-<div class="btns">
-<a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=ed639f171b7c4953">
-GDFLiX - Watch/Download - 826MB
-</a>
-
-<a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=84f4ad2d90d84e1e">
-Telegram - Watch/Download - 826MB
-</a>
-</div>
-
-<div class="episode-title">
-02. Lavalok Ke Danav
-</div>
-
-<div class="btns">
-<a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=d0cadd2af89c49ac">
-GDFLiX - Watch/Download - 965MB
-</a>
-
-<a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=e905431430f54549">
-Telegram - Watch/Download - 965MB
-</a>
-</div>
-
-<div class="episode-title">
-03. Divyadeevar Ka Naash
-</div>
-
-<div class="btns">
-<a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=9430cff18e0b4f71">
-GDFLiX - Watch/Download - 739MB
-</a>
-
-<a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=a6da149c51f64969">
-Telegram - Watch/Download - 739MB
-</a>
-</div>
-</div>
-    </div>
-
-    <div class="ep">
-
-<button class="quality-btn" onclick="toggleQuality(this)">
-1080p NF WEB-DL ESubs (AV1)
-</button>
-
-<div class="quality-content">
-
-<div class="episode-title">
-01. Divyadeevar Ki Suraksha
-</div>
-
-<div class="btns">
-<a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=e5eded1a69ee40df">
-GDFLiX - Watch/Download - 778MB
-</a>
-
-<a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=025fa9665ded463c">
-Telegram - Watch/Download - 778MB
-</a>
-</div>
-
-<div class="episode-title">
-02. Lavalok Ke Danav
-</div>
-
-<div class="btns">
-<a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=16f2ce6aa4154481">
-GDFLiX - Watch/Download - 888MB
-</a>
-
-<a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=b99c2cc8757b4dbc">
-Telegram - Watch/Download - 888MB
-</a>
-</div>
-
-<div class="episode-title">
-03. Divyadeevar Ka Naash
-</div>
-
-<div class="btns">
-<a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=39218c23b01e459a">
-GDFLiX - Watch/Download - 740MB
-</a>
-
-<a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=ae71aa57c4794648">
-Telegram - Watch/Download - 740MB
-</a>
-</div>
-</div>
-    </div>
-
-    <div class="ep">
-
-<button class="quality-btn" onclick="toggleQuality(this)">
-1080p NF WEB-DL ESubs (H265)
-</button>
-
-<div class="quality-content">
-
-<div class="episode-title">
-01. Divyadeevar Ki Suraksha
-</div>
-
-<div class="btns">
-<a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=d647d25550094919">
-GDFLiX - Watch/Download - 903MB
-</a>
-
-<a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=3b32bacbca3445aa">
-Telegram - Watch/Download - 903MB
-</a>
-</div>
-
-<div class="episode-title">
-02. Lavalok Ke Danav
-</div>
-
-<div class="btns">
-<a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=d36bed855bfb4e55">
-GDFLiX - Watch/Download - 936MB
-</a>
-
-<a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=add1d77080b64dc3">
-Telegram - Watch/Download - 936MB
-</a>
-</div>
-
-<div class="episode-title">
-03. Divyadeevar Ka Naash
-</div>
-
-<div class="btns">
-<a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=ef4c96d4e84d473d">
-GDFLiX - Watch/Download - 861MB
-</a>
-
-<a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=09adf0095c0f406c">
-Telegram - Watch/Download - 861MB
-</a>
-</div>
-</div>
-    </div>
-
-      <div class="ep">
-
-<button class="quality-btn" onclick="toggleQuality(this)">
-1080p NF WEB-DL ESubs (H264)
-</button>
-
-<div class="quality-content">
-
-<div class="episode-title">
-01. Divyadeevar Ki Suraksha
-</div>
-
-<div class="btns">
-<a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=8982849fdc254648">
-GDFLiX - Watch/Download - 1.71GB
-</a>
-
-<a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=bae14704d15f4aad">
-Telegram - Watch/Download - 1.72GB
-</a>
-</div>
-
-<div class="episode-title">
-02. Lavalok Ke Danav
-</div>
-
-<div class="btns">
-<a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=97446328ac5b415b">
-GDFLiX - Watch/Download - 1.7GB
-</a>
-
-<a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=31dc0d05fcb24b38">
-Telegram - Watch/Download - 1.7GB
-</a>
-</div>
-
-<div class="episode-title">
-03. Divyadeevar Ka Naash
-</div>
-
-<div class="btns">
-<a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=079c2ceeaf9e44e5">
-GDFLiX - Watch/Download - 1.71GB
-</a>
-
-<a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=1a5ceee1ce2d43bc">
-Telegram - Watch/Download - 1.71GB
-</a>
-</div>
-</div>
-    </div>
-
-
-    <p style="
+    <div class="wrap">
+        <div class="open-hero">
+            <img src="https://i.postimg.cc/JzVj1jyB/file-00000000492481f49c3ae111f5c76ba4.png" alt="Atoz Cartoons Premium Chhota Bheem: Mahashaitaan Rise of the Dark Dimension Mini Series">
+            <div class="overlay"></div>
+            <div class="text">
+                <h1>Chhota Bheem: Mahashaitaan Ka Mahavaar</h1>
+                <p>Chhota Bheem and his friends face a new challenge when the powerful MahaShaitaan threatens peace across different kingdoms....</p>
+            </div>
+        </div>
+
+        <img class="poster" src="https://i.postimg.cc/3JMZwsVh/Picsart-26-12-19-11-13-43-069.jpg" alt="Atoz Cartoons Premium - Chhota Bheem: Mahashaitaan Rise of the Dark Dimension Mini Series">
+
+        <div class="box">
+            <h2><i class="fas fa-info-circle"></i> DETAILS</h2>
+            <table>
+                <tr>
+                    <td>Title</td>
+                    <td>Chhota Bheem: Mahashaitaan Ka Mahavaar</td>
+                </tr>
+                <tr>
+                    <td>Release Year</td>
+                    <td>2024</td>
+                </tr>
+                <tr>
+                    <td>Genre</td>
+                    <td>Animation • Action • Adventure</td>
+                </tr>
+                <tr>
+                    <td>Episodes</td>
+                    <td>03</td>
+                </tr>
+                <tr>
+                    <td>Quality</td>
+                    <td>540p, 720p, 1080p NF WEB-DL</td>
+                </tr>
+                <tr>
+                    <td>Language</td>
+                    <td>Hindi - English (AAC 2.0 - 128kbps)</td>
+                </tr>
+                <tr>
+                    <td>Duration</td>
+                    <td>46 Minutes (Per Episode)</td>
+                </tr>
+                <tr>
+                    <td>OTT</td>
+                    <td>Netflix</td>
+                </tr>
+                <tr>
+                    <td>Uploader</td>
+                    <td>Atoz Cartoons Premium</td>
+                </tr>
+            </table>
+
+            <div class="tags">
+                <span class="tag">MINI SERIES</span>
+                <span class="tag">DUAL AUDIO</span>
+                <span class="tag">HINDI DUBBED</span>
+                <span class="tag">ENGLISH DUB</span>
+                <span class="tag">ENGLISH SUB</span>
+                <span class="tag">NETFLIX</span>
+            </div>
+        </div>
+
+        <div class="box">
+            <h2><i class="fas fa-book"></i> STORY</h2>
+            <div class="story">Chhota Bheem and his friends face a new challenge when the powerful MahaShaitaan threatens peace across different kingdoms. As evil forces spread chaos, Bheem and his team must come together, overcome difficult challenges, and fight to protect their world. An exciting adventure filled with courage, friendship, and teamwork.Chhota Bheem and his friends face a new challenge when the powerful MahaShaitaan threatens peace across different kingdoms. As evil forces spread chaos, Bheem and his team must come together, overcome difficult challenges, and fight to protect their world. An exciting adventure filled with courage, friendship, and teamwork.</div>
+        </div>
+
+        <script>
+            atOptions = {
+                'key': '3d21b21b3991467067e736e54be67878',
+                'format': 'iframe',
+                'height': 50,
+                'width': 320,
+                'params': {}
+            };
+        </script>
+        <script data-cfasync="false" src="https://bauval.org/22/3d21b21b3991467067e736e54be67878"></script>
+
+        <div class="box">
+            <h2><i class="fab fa-telegram-plane"></i> JOIN US ON TELEGRAM</h2>
+            <div class="story" style="text-align:center">
+                <a href="https://t.me/+yt1dK4iKsR44ZTU0" target="_blank" rel="noopener noreferrer" style="color:#5ab7ff;font-weight:800">Open Telegram Channel</a>
+            </div>
+        </div>
+
+        <script>
+            atOptions = {
+                'key': '636f9872420352dbbad428c82dd14bd5',
+                'format': 'iframe',
+                'height': 50,
+                'width': 320,
+                'params': {}
+            };
+        </script>
+        <script src="https://bauval.org/22/636f9872420352dbbad428c82dd14bd5"></script>
+
+        <div class="ep-title">DOWNLOAD LINKS</div>
+
+        <div class="ep">
+
+            <button class="quality-btn" onclick="toggleQuality(this)">
+                540p NF WEB-DL ESubs (H264)
+            </button>
+
+            <div class="quality-content">
+
+                <div class="episode-title">
+                    01. Mahapankti Mahapralay
+                </div>
+
+                <div class="btns">
+                    <a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=282b0171de9c44f4">
+                        GDFLiX - Watch/Download - 277MB
+                    </a>
+
+                    <a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=fab825f419c84b22">
+                        Telegram - Watch/Download - 277MB
+                    </a>
+                </div>
+
+                <div class="episode-title">
+                    02. Yogi Parashar Ke Mitra
+                </div>
+
+                <div class="btns">
+                    <a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=227a9076be2e4056">
+                        GDFLiX - Watch/Download - 221MB
+                    </a>
+
+                    <a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=bc67a62fa23a4b4d">
+                        Telegram - Watch/Download - 221MB
+                    </a>
+                </div>
+
+                <div class="episode-title">
+                    03. Bhabhootkaal Ka Tejas
+                </div>
+
+                <div class="btns">
+                    <a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=d528f1c407dc4f39">
+                        GDFLiX - Watch/Download - 233MB
+                    </a>
+
+                    <a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=c70a621dd5c04303">
+                        Telegram - Watch/Download - 233MB
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="ep">
+
+            <button class="quality-btn" onclick="toggleQuality(this)">
+                720p NF WEB-DL ESubs (H265)
+            </button>
+
+            <div class="quality-content">
+
+                <div class="episode-title">
+                    01. Mahapankti Mahapralay
+                </div>
+
+                <div class="btns">
+                    <a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=fccdf966d2f6478b">
+                        GDFLiX - Watch/Download - 247MB
+                    </a>
+
+                    <a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=cf9197f5a1e34d62">
+                        Telegram - Watch/Download - 247MB
+                    </a>
+                </div>
+
+                <div class="episode-title">
+                    02. Yogi Parashar Ke Mitra
+                </div>
+
+                <div class="btns">
+                    <a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=502471f965c7451c">
+                        GDFLiX - Watch/Download - 225MB
+                    </a>
+
+                    <a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=0123ce8f8f1b47ec">
+                        Telegram - Watch/Download - 225MB
+                    </a>
+                </div>
+
+                <div class="episode-title">
+                    03. Bhabhootkaal Ka Tejas
+                </div>
+
+                <div class="btns">
+                    <a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=fa94b343c8bd457e">
+                        GDFLiX - Watch/Download - 227MB
+                    </a>
+
+                    <a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=6b8927fc7a104589">
+                        Telegram - Watch/Download - 227MB
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="ep">
+
+            <button class="quality-btn" onclick="toggleQuality(this)">
+                720p NF WEB-DL ESubs (H264)
+            </button>
+
+            <div class="quality-content">
+
+                <div class="episode-title">
+                    01. Mahapankti Mahapralay
+                </div>
+
+                <div class="btns">
+                    <a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=ab7323ec32034b91">
+                        GDFLiX - Watch/Download - 677MB
+                    </a>
+
+                    <a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=04fc1b39cf7b4a99">
+                        Telegram - Watch/Download - 677MB
+                    </a>
+                </div>
+
+                <div class="episode-title">
+                    02. Yogi Parashar Ke Mitra
+                </div>
+
+                <div class="btns">
+                    <a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=eaae8b43415b473f">
+                        GDFLiX - Watch/Download - 790MB
+                    </a>
+
+                    <a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=4be4d185595740f4">
+                        Telegram - Watch/Download - 790MB
+                    </a>
+                </div>
+
+                <div class="episode-title">
+                    03. Bhabhootkaal Ka Tejas
+                </div>
+
+                <div class="btns">
+                    <a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=03e26ca24a134443">
+                        GDFLiX - Watch/Download - 829MB
+                    </a>
+
+                    <a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=ddc19c379f3f4fae">
+                        Telegram - Watch/Download - 829MB
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="ep">
+
+            <button class="quality-btn" onclick="toggleQuality(this)">
+                1080p NF WEB-DL ESubs (AV1)
+            </button>
+
+            <div class="quality-content">
+
+                <div class="episode-title">
+                    01. Mahapankti Mahapralay
+                </div>
+
+                <div class="btns">
+                    <a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=8ccd88744b6b4341">
+                        GDFLiX - Watch/Download - 831MB
+                    </a>
+
+                    <a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=410d678c829d4dad">
+                        Telegram - Watch/Download - 831MB
+                    </a>
+                </div>
+
+                <div class="episode-title">
+                    02. Yogi Parashar Ke Mitra
+                </div>
+
+                <div class="btns">
+                    <a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=fa4f13c86628457c">
+                        GDFLiX - Watch/Download - 749MB
+                    </a>
+
+                    <a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=a294e92ca8b04279">
+                        Telegram - Watch/Download - 749MB
+                    </a>
+                </div>
+
+                <div class="episode-title">
+                    03. Bhabhootkaal Ka Tejas
+                </div>
+
+                <div class="btns">
+                    <a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=983d63eab72946b8">
+                        GDFLiX - Watch/Download - 735MB
+                    </a>
+
+                    <a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=a47a7361ec78420f">
+                        Telegram - Watch/Download - 735MB
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="ep">
+
+            <button class="quality-btn" onclick="toggleQuality(this)">
+                1080p NF WEB-DL ESubs (H265)
+            </button>
+
+            <div class="quality-content">
+
+                <div class="episode-title">
+                    01. Mahapankti Mahapralay
+                </div>
+
+                <div class="btns">
+                    <a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=42b908cd90bc467b">
+                        GDFLiX - Watch/Download - 801MB
+                    </a>
+
+                    <a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=c8c6c6ab53184d47">
+                        Telegram - Watch/Download - 801MB
+                    </a>
+                </div>
+
+                <div class="episode-title">
+                    02. Yogi Parashar Ke Mitra
+                </div>
+
+                <div class="btns">
+                    <a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=b86ef8ae26e34383">
+                        GDFLiX - Watch/Download - 708MB
+                    </a>
+
+                    <a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=f553885a0b7e4bfc">
+                        Telegram - Watch/Download - 708MB
+                    </a>
+                </div>
+
+                <div class="episode-title">
+                    03. Bhabhootkaal Ka Tejas
+                </div>
+
+                <div class="btns">
+                    <a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=2473fbaeec3d4ea0">
+                        GDFLiX - Watch/Download - 783MB
+                    </a>
+
+                    <a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=851ffe6039814c5c">
+                        Telegram - Watch/Download - 783MB
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="ep">
+
+            <button class="quality-btn" onclick="toggleQuality(this)">
+                1080p NF WEB-DL ESubs (H264)
+            </button>
+
+            <div class="quality-content">
+
+                <div class="episode-title">
+                    01. Mahapankti Mahapralay
+                </div>
+
+                <div class="btns">
+                    <a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=9dd44af118724a81">
+                        GDFLiX - Watch/Download - 1.61GB
+                    </a>
+
+                    <a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=43c991c40c2c4413">
+                        Telegram - Watch/Download - 1.61GB
+                    </a>
+                </div>
+
+                <div class="episode-title">
+                    02. Yogi Parashar Ke Mitra
+                </div>
+
+                <div class="btns">
+                    <a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=313530adb7db4061">
+                        GDFLiX - Watch/Download - 1.65GB
+                    </a>
+
+                    <a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=fd7e6b5b18074c8b">
+                        Telegram - Watch/Download - 1.65GB
+                    </a>
+                </div>
+
+                <div class="episode-title">
+                    03. Bhabhootkaal Ka Tejas
+                </div>
+
+                <div class="btns">
+                    <a class="btn drive" href="https://atozcartoonspremium.xyz/redirect.html?token=18c71df39f0e476d">
+                        GDFLiX - Watch/Download - 1.67GB
+                    </a>
+
+                    <a class="btn tg" href="https://atozcartoonspremium.xyz/redirect.html?token=7e6d0732bee24c89">
+                        Telegram - Watch/Download - 1.67GB
+                    </a>
+                </div>
+            </div>
+        </div>
+
+
+        <p style="
   text-align:center;
   font-weight:bold;
   font-size:clamp(20px, 4vw, 28px);
 ">
-  COMPLETED SERIES ADDED
-    </p>
+            COMPLETED SERIES ADDED
+        </p>
 
-      <script>
-  atOptions = {
-    'key' : '04abd1b59680000828d361217c37bd3b',
-    'format' : 'iframe',
-    'height' : 250,
-    'width' : 300,
-    'params' : {}
-  };
-</script>
-<script src="https://bauval.org/22/04abd1b59680000828d361217c37bd3b"></script>
+        <script>
+            atOptions = {
+                'key': '04abd1b59680000828d361217c37bd3b',
+                'format': 'iframe',
+                'height': 250,
+                'width': 300,
+                'params': {}
+            };
+        </script>
+        <script src="https://bauval.org/22/04abd1b59680000828d361217c37bd3b"></script>
 
-    <div class="howto">
-      <a href="https://drive.google.com/file/d/12RsbKhOsXehCb4--6rKULm7Eg73mbptB/view?usp=sharing" target="_blank" rel="noopener noreferrer">How To Download</a>
+        <div class="howto">
+            <a href="https://drive.google.com/file/d/12RsbKhOsXehCb4--6rKULm7Eg73mbptB/view?usp=sharing" target="_blank" rel="noopener noreferrer">How To Download</a>
+        </div>
+
+        <div class="box">
+            <h2><i class="fas fa-envelope"></i> CONTACT</h2>
+            <div class="story">Email: syedzaidjavaid@gmail.com<br>Telegram: @AtozCartoonsPremium</div>
+        </div>
     </div>
 
-    <div class="box">
-      <h2><i class="fas fa-envelope"></i> CONTACT</h2>
-      <div class="story">Email: syedzaidjavaid@gmail.com<br>Telegram: @AtozCartoonsPremium</div>
+    <div class="footer">
+        <p>Atoz Cartoons Premium - Premium Cartoons, Anime, Movies & OTT Collection</p>
+        <p class="copyright">© <span id="copyrightYear"></span> Atoz Cartoons Premium. All Rights Reserved.</p>
     </div>
-  </div>
 
-  <div class="footer">
-    <p>Atoz Cartoons Premium - Premium Cartoons, Anime, Movies & OTT Collection</p>
-    <p class="copyright">© <span id="copyrightYear"></span> Atoz Cartoons Premium. All Rights Reserved.</p>
-  </div>
+    <script>
+        document.getElementById('copyrightYear').textContent = new Date().getFullYear();
 
-  <script>
-    document.getElementById('copyrightYear').textContent = new Date().getFullYear();
+        const searchToggle = document.getElementById('searchToggle');
+        const searchBox = document.getElementById('searchBox');
+        const brandTitle = document.getElementById('brandTitle');
+        const searchInput = document.getElementById('searchInput');
+        const searchBtn = document.getElementById('searchBtn');
 
-    const searchToggle = document.getElementById('searchToggle');
-    const searchBox = document.getElementById('searchBox');
-    const brandTitle = document.getElementById('brandTitle');
-    const searchInput = document.getElementById('searchInput');
-    const searchBtn = document.getElementById('searchBtn');
+        function doSearch() {
+            const q = searchInput.value.trim();
+            if (!q) return;
+            window.location.href = '/?q=' + encodeURIComponent(q);
+        }
 
-    function doSearch() {
-      const q = searchInput.value.trim();
-      if (!q) return;
-      window.location.href = '/?q=' + encodeURIComponent(q);
-    }
+        searchToggle.addEventListener('click', () => {
+            const active = searchBox.classList.toggle('active');
+            brandTitle.classList.toggle('hide', active);
+            if (active) searchInput.focus();
+            if (!active) searchInput.value = '';
+        });
 
-    searchToggle.addEventListener('click', () => {
-      const active = searchBox.classList.toggle('active');
-      brandTitle.classList.toggle('hide', active);
-      if (active) searchInput.focus();
-      if (!active) searchInput.value = '';
-    });
-
-    searchBtn.addEventListener('click', doSearch);
-    searchInput.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter') doSearch();
-    });
-  </script>
-  <script>
-function toggleQuality(button){
-    const box = button.nextElementSibling;
-    box.classList.toggle("show");
-}
-  </script>
+        searchBtn.addEventListener('click', doSearch);
+        searchInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') doSearch();
+        });
+    </script>
+    <script>
+        function toggleQuality(button) {
+            const box = button.nextElementSibling;
+            box.classList.toggle("show");
+        }
+    </script>
 </body>
+
 </html>
