@@ -1,5 +1,14 @@
 [
   {
+    "category": "Season 19",
+    "tags": ["Multi Audio", "BluRay", "Hin Dub", "Eng Dub", "Eng Sub", "Naruto Shippuden"],
+    "title": "📌 Naruto: Shippuden Season 19",
+    "story": "We go back in time to Sasuke’s defection from the Hidden Leaf Village...",
+    "pinned": true,
+    "image": "https://i.postimg.cc/Dwx2FSdg/Naruto-Shippuden-Season-19-Atoz-Cartoons-Premium.jpg",
+    "file": "naruto-shippuden-season-19-multi-audio-bluray.html"
+  },
+  {
     "category": "Season 01",
     "tags": ["Multi Audio", "Amazon Prime Video", "Cartoons", "Hindi Dubbed", "English Dub", "Mini Series", "Chhota Bheem", "Little Singham"],
     "title": "📌 Rise of Anshaks: Heroes of Destiny Season 01",
@@ -20,9 +29,8 @@
   {
     "category": "Season 18",
     "tags": ["Multi Audio", "BluRay", "Hin Dub", "Eng Dub", "Eng Sub", "Naruto Shippuden"],
-    "title": "📌 Naruto: Shippuden Season 18",
+    "title": "Naruto: Shippuden Season 18",
     "story": "In an interesting turn of events, Obito becomes the Jinchuriki for the Ten-Tails...",
-    "pinned": true,
     "image": "https://i.postimg.cc/ZnSjDbLR/Naruto-Shippuden-Season-18-Atoz-Cartoons-Premium.jpg",
     "file": "naruto-shippuden-season-18-multi-audio-bluray.html"
   },
