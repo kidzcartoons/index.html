@@ -422,108 +422,6 @@
       .search-form{max-width:none}
     }
   </style>
-  
-<style>
-/* WINTER SNOW EFFECT */
-#winter-snow {
-    position: fixed;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-    z-index: 999999;
-    overflow: hidden;
-}
-
-.snowflake {
-    position: absolute;
-    top: -20px;
-    color: white;
-    user-select: none;
-    pointer-events: none;
-    text-shadow: 0 0 5px #8bdcff;
-    animation: snowfall linear infinite;
-}
-
-@keyframes snowfall {
-    0% {
-        transform: translate3d(0, -10px, 0) rotate(0deg);
-    }
-    100% {
-        transform: translate3d(60px, 110vh, 0) rotate(360deg);
-    }
-}
-
-/* SNOW ON POST BOXES */
-.post, .post-item, .post-card,
-.blog-post, article, .post-container {
-    position: relative;
-    overflow: hidden;
-}
-
-.post::before, .post-item::before,
-.post-card::before, .blog-post::before,
-article::before, .post-container::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 9px;
-    background: linear-gradient(
-        to bottom,
-        #ffffff 0%,
-        #f4fcff 50%,
-        rgba(255,255,255,0) 100%
-    );
-    border-radius: 50% 50% 0 0;
-    pointer-events: none;
-    z-index: 10;
-}
-
-/* WINTER IMAGE EFFECT */
-.post img, .post-item img,
-.post-card img, .blog-post img,
-article img, .post-container img {
-    border-radius: 5px;
-}
-
-/* MOBILE PERFORMANCE */
-@media (max-width: 768px) {
-    .snowflake {
-        text-shadow: 0 0 3px white;
-    }
-}
-</style>
-
-<div id="winter-snow"></div>
-
-<script>
-(function () {
-    const container = document.getElementById("winter-snow");
-    if (!container) return;
-
-    const snowSymbols = ["❄", "❅", "❆", "•"];
-    const snowCount = window.innerWidth < 768 ? 35 : 75;
-
-    for (let i = 0; i < snowCount; i++) {
-        const snow = document.createElement("span");
-
-        snow.className = "snowflake";
-        snow.textContent =
-            snowSymbols[Math.floor(Math.random() * snowSymbols.length)];
-
-        snow.style.left = Math.random() * 100 + "vw";
-        snow.style.fontSize = (8 + Math.random() * 13) + "px";
-        snow.style.opacity = 0.3 + Math.random() * 0.7;
-        snow.style.animationDuration = (7 + Math.random() * 12) + "s";
-        snow.style.animationDelay = (-Math.random() * 15) + "s";
-
-        container.appendChild(snow);
-    }
-})();
-</script>
-
 </head>
 <body>
 
@@ -983,6 +881,5 @@ article img, .post-container img {
     if(!seen){document.getElementById('domainNotice').style.display='flex';}
   });
 </script>
-<!-- ===== Domain Notice Popup END ===== -->
 </body>
 </html>
