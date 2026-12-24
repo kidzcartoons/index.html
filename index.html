@@ -950,6 +950,94 @@
               snowDrip 3.2s ease-in-out 1.4s infinite alternate;
   }
 
+  <!-- ===== SANTA START ===== -->
+<style>
+  .santa-wrap{
+    position:fixed; left:10px; bottom:10px;
+    width:120px; height:180px;
+    z-index:9992; pointer-events:none;
+    animation:santaIn 1s cubic-bezier(.2,.9,.3,1.2) .3s both;
+  }
+  .santa-wrap svg{ width:100%; height:100%; overflow:visible; animation:santaBob 2.4s ease-in-out infinite; }
+  .santa-arm{ transform-origin:88px 92px; animation:santaWave 1s ease-in-out infinite alternate; }
+  .santa-pom{ transform-origin:90px 34px; animation:santaPom 2s ease-in-out infinite alternate; }
+  .santa-eye{ transform-origin:center; transform-box:fill-box; animation:santaBlink 4s infinite; }
+
+  .santa-bubble{
+    position:absolute; left:100px; bottom:150px;
+    min-width:190px; padding:10px 14px;
+    background:#fff; color:#1b1b1b;
+    border-radius:16px;
+    font:700 14px/1.35 "Segoe UI",Tahoma,sans-serif;
+    text-align:center; text-decoration:none;
+    box-shadow:0 8px 22px rgba(0,0,0,.35);
+    pointer-events:auto;
+    transform-origin:0 100%;
+    animation:bubblePop 6s ease-in-out 1.2s infinite;
+  }
+  .santa-bubble b{ display:block; color:#229ed9; font-size:15px; margin-top:2px; }
+  .santa-bubble::after{
+    content:""; position:absolute; left:-9px; bottom:14px;
+    border:9px solid transparent; border-right-color:#fff; border-left:0;
+  }
+
+  @keyframes santaIn  { from{transform:translateY(120%) scale(.8);opacity:0} to{transform:none;opacity:1} }
+  @keyframes santaBob { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-4px)} }
+  @keyframes santaWave{ from{transform:rotate(8deg)} to{transform:rotate(38deg)} }
+  @keyframes santaPom { from{transform:rotate(-14deg)} to{transform:rotate(14deg)} }
+  @keyframes santaBlink{ 0%,92%,100%{transform:scaleY(1)} 96%{transform:scaleY(.1)} }
+  @keyframes bubblePop{
+    0%   { transform:scale(0) rotate(-6deg); opacity:0; }
+    8%   { transform:scale(1.12) rotate(2deg); opacity:1; }
+    14%  { transform:scale(1) rotate(0); }
+    50%  { transform:scale(1.04) translateY(-3px); }
+    88%  { transform:scale(1) translateY(0); opacity:1; }
+    100% { transform:scale(.9); opacity:0; }
+  }
+
+  @media (max-width:480px){
+    .santa-wrap{ width:84px; height:126px; left:4px; bottom:8px; }
+    .santa-bubble{ left:70px; bottom:104px; min-width:160px; font-size:12px; padding:8px 10px; }
+    .santa-bubble b{ font-size:13px; }
+  }
+  @media (prefers-reduced-motion: reduce){
+    .santa-wrap,.santa-wrap svg,.santa-arm,.santa-pom,.santa-eye,.santa-bubble{ animation:none !important; }
+  }
+</style>
+
+<div class="santa-wrap">
+  <a class="santa-bubble" href="https://t.me/AtozCartoonsPremium" target="_blank" rel="noopener">
+    Join Our Telegram
+    <b>@AtozCartoonsPremium</b>
+  </a>
+  <svg viewBox="0 0 120 180" aria-hidden="true">
+    <rect x="36" y="150" width="20" height="22" rx="6" fill="#222"/>
+    <rect x="64" y="150" width="20" height="22" rx="6" fill="#222"/>
+    <rect x="28" y="78" width="64" height="78" rx="22" fill="#d62828"/>
+    <rect x="28" y="146" width="64" height="10" rx="5" fill="#fff"/>
+    <rect x="56" y="82" width="8" height="64" fill="#fff" opacity=".9"/>
+    <rect x="28" y="116" width="64" height="11" fill="#1d1d1d"/>
+    <rect x="53" y="114" width="14" height="15" rx="2" fill="#f4c430"/>
+    <rect x="16" y="88" width="15" height="44" rx="7" fill="#d62828"/>
+    <circle cx="23" cy="134" r="8" fill="#fff"/>
+    <g class="santa-arm">
+      <rect x="86" y="58" width="15" height="40" rx="7" fill="#d62828"/>
+      <circle cx="93" cy="56" r="8" fill="#fff"/>
+    </g>
+    <circle cx="60" cy="60" r="21" fill="#ffd9b3"/>
+    <path d="M38,62 Q40,102 60,106 Q80,102 82,62 Q60,80 38,62Z" fill="#fff"/>
+    <ellipse cx="51" cy="68" rx="10" ry="6" fill="#fff"/>
+    <ellipse cx="69" cy="68" rx="10" ry="6" fill="#fff"/>
+    <circle cx="60" cy="63" r="4.5" fill="#f08a8a"/>
+    <circle class="santa-eye" cx="52" cy="54" r="2.4" fill="#222"/>
+    <circle class="santa-eye" cx="68" cy="54" r="2.4" fill="#222"/>
+    <path d="M38,48 Q44,14 66,11 Q84,11 92,34 L84,48 Z" fill="#d62828"/>
+    <rect x="33" y="43" width="54" height="11" rx="5.5" fill="#fff"/>
+    <circle class="santa-pom" cx="92" cy="34" r="7.5" fill="#fff"/>
+  </svg>
+</div>
+<!-- ===== SANTA END ===== -->
+
   /* STYLE 4: dhalwan (ek taraf zyada barf) */
   .card:nth-child(4n)::before{
     height:40px;
