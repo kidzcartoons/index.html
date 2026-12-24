@@ -2637,8 +2637,12 @@ const linksDB = {
   '45e5b1b7a5ae400b': 'https://gplinks.co/EJWf6lY?skip_sub=1',
   '80cc16a7ab35446b': 'https://gplinks.co/CgH8I2R?skip_sub=1',
   '01944d0f58bd4b17': 'https://gplinks.co/MEYGGWW?skip_sub=1',
-  '509e102a37714bd4': 'https://gplinks.co/bveHJ7Lp?skip_sub=1'
-};
+  '509e102a37714bd4': 'https://gplinks.co/bveHJ7Lp?skip_sub=1',
+  'c8852f6db0ab4968': 'https://gplinks.co/aUhGHWI?skip_sub=1',
+  '0f8045caf525458d': 'https://gplinks.co/qJH7qLq?skip_sub=1',
+  'd3c8ef774daf46a7': 'https://gplinks.co/Lbz8B?skip_sub=1',
+  'e805a106799640b9': 'https://gplinks.co/z4aR?skip_sub=1'
+ };
 
 export default function handler(req, res) {
   const { token } = req.query;
