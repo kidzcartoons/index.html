@@ -1,14 +1,5 @@
 [
   {
-    "category": "Season 19",
-    "tags": ["Multi Audio", "BluRay", "Hin Dub", "Eng Dub", "Eng Sub", "Naruto Shippuden"],
-    "title": "📌 Naruto: Shippuden Season 19",
-    "story": "We go back in time to Sasuke’s defection from the Hidden Leaf Village...",
-    "pinned": true,
-    "image": "https://i.postimg.cc/Dwx2FSdg/Naruto-Shippuden-Season-19-Atoz-Cartoons-Premium.jpg",
-    "file": "naruto-shippuden-season-19-multi-audio-bluray.html"
-  },
-  {
     "category": "Season 01",
     "tags": ["Multi Audio", "Amazon Prime Video", "Cartoons", "Hindi Dubbed", "English Dub", "Mini Series", "Chhota Bheem", "Little Singham"],
     "title": "📌 Rise of Anshaks: Heroes of Destiny Season 01",
@@ -25,6 +16,14 @@
     "pinned": true,
     "image": "https://i.postimg.cc/Y9XgTmCj/Rise-of-Anshaks-Heroes-of-Destiny-Season-1-Atoz-Cartoons-Premium.png",
     "file": "rise-of-anshaks-heroes-of-destiny-season-1-multi-audio-tplay-web-dl.html"
+  },
+  {
+    "category": "Season 19",
+    "tags": ["Multi Audio", "BluRay", "Hin Dub", "Eng Dub", "Eng Sub", "Naruto Shippuden"],
+    "title": "Naruto: Shippuden Season 19",
+    "story": "We go back in time to Sasuke’s defection from the Hidden Leaf Village...",
+    "image": "https://i.postimg.cc/Dwx2FSdg/Naruto-Shippuden-Season-19-Atoz-Cartoons-Premium.jpg",
+    "file": "naruto-shippuden-season-19-multi-audio-bluray.html"
   },
   {
     "category": "Movies",
