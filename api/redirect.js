@@ -2726,7 +2726,17 @@ const linksDB = {
   'a517b8cebcf34f9c': 'https://gplinks.co/WYcjj?skip_sub=1',
   'ddb78443c0a2495f': 'https://gplinks.co/BSglbvn?skip_sub=1',
   '1683bf762a17455e': 'https://gplinks.co/oFmLqnxP?skip_sub=1',
-  '0bb0867a95964446': 'https://gplinks.co/F89W2?skip_sub=1'
+  '0bb0867a95964446': 'https://gplinks.co/F89W2?skip_sub=1',
+  '34fd38a82ffa4365': 'https://gplinks.co/D1o0oHEh?skip_sub=1',
+  '5ee50f18874a476c': 'https://gplinks.co/xqTeJzj?skip_sub=1',
+  'ea68ebf99a59471c': 'https://gplinks.co/IUIzR?skip_sub=1',
+  '7b5db89220df4356': 'https://gplinks.co/fub0b7d?skip_sub=1',
+  '08abcbc9779b43f4': 'https://gplinks.co/3YqQ4?skip_sub=1',
+  'b31a564375944beb': 'https://gplinks.co/nejPMhnw?skip_sub=1',
+  '4b7ffaaa103b43d8': 'https://gplinks.co/WtSVV19?skip_sub=1',
+  '8a89c5aa2a19430c': 'https://gplinks.co/XAGY20Xr?skip_sub=1',
+  'f33070ad2d8140a0': 'https://gplinks.co/XE3WXwlc?skip_sub=1',
+  '7a08a5e31fd44e48': 'https://gplinks.co/MohLjd?skip_sub=1'
  };
 
 export default function handler(req, res) {
